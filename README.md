@@ -37,9 +37,11 @@ Views per post since restarting on X:
 
 → Day 12 (Week 1 recap): 44 (+2 ♥)
 
-Total: 283 views across 13 posts (Test + Day 1–12). Followers gained: 0 (7 pre-existing). Money made: $0.
+→ Day 13 (3-episode milestone): 21
+
+Total: 304 views across 14 posts (Test + Day 1–13). Followers gained: 0 (7 pre-existing). Money made: $0.
 That is the real starting point — consistency is the test, not virality.
-Week 2: fewer broadcasts, more engagement. Day 12 = Week 1 recap, then going vertical: English short-drama scripts and active outreach on Upwork/Fiverr. Grok weekly wrap-up canceled (8/22 decision).
+Week 3: fewer broadcasts, more engagement. Going vertical: English short-drama scripts, active outreach (email/LinkedIn), and a data-driven X content plan (see money-launch/X-运营调研报告-2026-08-25.md). Grok weekly wrap-up canceled (8/22 decision).
 
 ---
 
