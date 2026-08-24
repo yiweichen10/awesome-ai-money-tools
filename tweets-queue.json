@@ -314,7 +314,9 @@
     "clip": "money-launch/末世短剧样品/10-样片A-ep1-city-freeze-grok-2026-08-24.mp4",
     "clip_specs": "6.04s, 448x672, 24fps, 4.9MB",
     "published_date": null,
-    "reported": null
+    "reported": null,
+    "status": "paused_pivot",
+    "pivot_note": "Short-drama line paused 2026-08-25 (user pivot to X operations). Assets archived; may repurpose clip/cards later."
   },
   {
     "day": 15,
@@ -331,7 +333,9 @@
     "reported": null,
     "generation_blocked": true,
     "block_reason": "Grok Imagine free window ended (paid since 2026-03-19; SuperGrok ~\\/mo or API pay-per-use). No spend per rule.",
-    "fallback": "Static concept card (free local HTML->PNG render) or drop post; decision in X-运营调研报告-2026-08-25.md"
+    "fallback": "Static concept card (free local HTML->PNG render) or drop post; decision in X-运营调研报告-2026-08-25.md",
+    "status": "paused_pivot",
+    "pivot_note": "Short-drama line paused 2026-08-25 (user pivot to X operations). Assets archived; may repurpose clip/cards later."
   },
   {
     "day": 16,
@@ -348,7 +352,9 @@
     "reported": null,
     "generation_blocked": true,
     "block_reason": "Grok Imagine free window ended (paid since 2026-03-19; SuperGrok ~\\/mo or API pay-per-use). No spend per rule.",
-    "fallback": "Static concept card (free local HTML->PNG render) or drop post; decision in X-运营调研报告-2026-08-25.md"
+    "fallback": "Static concept card (free local HTML->PNG render) or drop post; decision in X-运营调研报告-2026-08-25.md",
+    "status": "paused_pivot",
+    "pivot_note": "Short-drama line paused 2026-08-25 (user pivot to X operations). Assets archived; may repurpose clip/cards later."
   },
   {
     "day": 17,
@@ -365,6 +371,19 @@
     "reported": null,
     "generation_blocked": true,
     "block_reason": "Grok Imagine free window ended (paid since 2026-03-19; SuperGrok ~\\/mo or API pay-per-use). No spend per rule.",
-    "fallback": "Static concept card (free local HTML->PNG render) or drop post; decision in X-运营调研报告-2026-08-25.md"
+    "fallback": "Static concept card (free local HTML->PNG render) or drop post; decision in X-运营调研报告-2026-08-25.md",
+    "status": "paused_pivot",
+    "pivot_note": "Short-drama line paused 2026-08-25 (user pivot to X operations). Assets archived; may repurpose clip/cards later."
+  },
+  {
+    "day": 18,
+    "slot": "morning",
+    "source": "x-growth-reboot",
+    "text": "Restarting this account as a public X-growth experiment: AI-assisted content, real numbers, no hype.\n\nWeek 1-2: 14 posts / 304 views / 0 followers gained / 0 replies.\n\nNew rules: one niche, weekly data posts, replies over likes.\n\nNumbers every week. #BuildInPublic #AI",
+    "published": false,
+    "needs_user_action": true,
+    "scheduled_date": "2026-08-26",
+    "card": "money-launch/发布配图/2026-08-26-x-growth-reboot.png",
+    "note": "Pivot post 2026-08-25: user decided to operate X as the main line (make money from X), short-drama paused. 251 chars, 2 tags, no links, no inducement."
   }
 ]
