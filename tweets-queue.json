@@ -379,11 +379,11 @@
     "day": 18,
     "slot": "morning",
     "source": "x-growth-reboot",
-    "text": "Replies > likes on X. That's the #1 ranking signal in 2026's algorithm.\n\nA post with 20 replies outranks one with 200 likes. Native video under 2:20 gets a boost. Links in the post body get suppressed.\n\nDwell time and bookmarks matter too.\n\n#XAlgorithm #AI",
+    "text": "Grok now powers every ranking decision on X — it reads posts, watches videos, scores in real time.\n\nFor creators: replies > likes. Native video under 2:20 gets a boost. Links in the post body get suppressed.\n\nTesting each one with real numbers.\n\n#Grok #XAlgorithm",
     "published": false,
     "needs_user_action": true,
-    "scheduled_date": "TBD-after-direction-lock",
+    "scheduled_date": "2026-08-26",
     "card": "money-launch/发布配图/2026-08-26-x-algorithm-rewards.png",
-    "note": "HELD 2026-08-25: user asked to research account direction before finalizing. Direction research = money-launch/X-账号定位研究-2026-08-25.md (recommendation C: AI content productivity lab). Post kept as fallback (algorithm insight fits C)."
+    "note": "First Grok-direction post (locked 8/25: direction C + Grok). Grok-powered algorithm insight; 2 tags, no links, no inducement. Card re-rendered with Grok branding."
   }
 ]

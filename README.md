@@ -41,7 +41,7 @@ Views per post since restarting on X:
 
 Total: 304 views across 14 posts (Test + Day 1–13). Followers gained: 0 (7 pre-existing). Money made: $0.
 That is the real starting point — consistency is the test, not virality.
-Week 3 (8/25 pivot): X operations is now the main line — a public X-growth experiment with AI-assisted content and real weekly numbers (see money-launch/X-运营调研报告-2026-08-25.md). Short-drama service line paused.
+Week 3 (8/25 pivot): X operations is the main line — a Grok-focused content lab (testing Grok and the Grok-powered X algorithm, with real weekly numbers; see money-launch/X-内容运营手册-Grok方向-2026-08-25.md). Short-drama service line paused.
 
 ---
 
