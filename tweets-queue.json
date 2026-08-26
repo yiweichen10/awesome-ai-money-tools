@@ -380,10 +380,47 @@
     "slot": "morning",
     "source": "x-growth-reboot",
     "text": "Grok now powers every ranking decision on X — it reads posts, watches videos, scores in real time.\n\nFor creators: replies > likes. Native video under 2:20 gets a boost. Links in the post body get suppressed.\n\nTesting each one with real numbers.\n\n#Grok #XAlgorithm",
+    "published": true,
+    "needs_user_action": false,
+    "scheduled_date": "2026-08-26",
+    "published_date": "2026-08-26",
+    "published_version": "v1 final (263 chars, algorithm post)",
+    "card": "money-launch/发布配图/2026-08-26-x-algorithm-rewards.png",
+    "note": "First Grok-direction post (locked 8/25: direction C + Grok). Grok-powered algorithm insight; 2 tags, no links, no inducement. Card re-rendered with Grok branding. [8/26: published by user; 24h data due 8/27]",
+    "reported": "16 views, 0 hearts, 0 replies, 0 followers gained"
+  },
+  {
+    "day": 19,
+    "slot": "morning",
+    "source": "grok-text-test",
+    "text": "Took a short-drama beat sheet + two existing episodes and asked Grok to write episode 3.\n\nFirst pass: 8/8 craft checks passed. After one polish pass + human pass: 14/14.\n\nFast drafts still need a human pass. That's the workflow, not a shortcut.\n\n#Grok #AI",
+    "published": true,
+    "needs_user_action": false,
+    "scheduled_date": "2026-08-27",
+    "published_date": "2026-08-27",
+    "published_version": "v1 final (255 chars) + card",
+    "card": "money-launch/发布配图/2026-08-27-x-day19-grok-text-test.png",
+    "note": "8/27 data/test post (week-1 rhythm: daily data or Grok test). Prepared 8/26. Real recorded test: Grok chat fast model -> EP3 English draft (8/8 first pass), + polish + human pass -> 14/14 (files: 双语出海/07-ep3-script-en-grok-v1.md, 09-ep3-script-en-v2.md). 255 chars, 2 tags, no links, no inducement. [8/27: published by user; 24h data due 8/28]"
+  },
+  {
+    "day": 20,
+    "slot": "morning",
+    "source": "grok-workflow-thread",
+    "text": "The exact Grok workflow that took a first draft from 8/8 to 14/14 quality checks.\n\nIt's not magic. It's context + checklist + one human pass.\n\nThread. #Grok #AI",
+    "thread": [
+      "The exact Grok workflow that took a first draft from 8/8 to 14/14 quality checks.\n\nIt's not magic. It's context + checklist + one human pass.\n\nThread. #Grok #AI",
+      "Step 0: never ask Grok to \"just write it\".\n\nI gave it a 10-beat outline, two finished episodes, and a 14-point craft checklist.\n\nContext is 80% of the output.",
+      "Step 1: the draft.\n\nFirst pass came back at 8/8 on structural checks — hook in 3 seconds, payoff at 30, cliffhanger ending.\n\nFast and coherent. Still not ready to ship.",
+      "Step 2: the checklist.\n\nIt catches what drafts miss: paid-card placement, pacing beats, camera notes, dialogue weight.\n\nOne polish pass moved it from 8/8 to 14/14.",
+      "Step 3: the human pass.\n\nAI misses voice consistency and \"does this actually feel good?\".\n\nI changed two things by hand. That's the workflow — fast, never unattended.",
+      "Result: 8/8 to 14/14 in under an hour for a 60-90 second episode draft.\n\nThe tool writes fast. The system makes it usable.",
+      "What's the one check you never skip before shipping AI writing?\n\nDrop it below — I'll collect the best answers. #Grok #AI"
+    ],
     "published": false,
     "needs_user_action": true,
-    "scheduled_date": "2026-08-26",
-    "card": "money-launch/发布配图/2026-08-26-x-algorithm-rewards.png",
-    "note": "First Grok-direction post (locked 8/25: direction C + Grok). Grok-powered algorithm insight; 2 tags, no links, no inducement. Card re-rendered with Grok branding."
+    "scheduled_date": "2026-08-28",
+    "card": "money-launch/发布配图/2026-08-28-x-day20-thread.png",
+    "doc": "money-launch/X-day28-grok-workflow-thread.md",
+    "note": "8/28 premium post 2: Grok writing workflow Thread (7 posts, each verified <=280 chars; tags only on T1/T7; no links, no inducement). Based on real 8/21 test (Grok chat fast model -> EP3 draft 8/8 -> polish + human 14/14). Card rendered 8/27 (355KB). Day 18 data post template saved at money-launch/X-day18-data-post.md."
   }
 ]

@@ -39,7 +39,9 @@ Views per post since restarting on X:
 
 → Day 13 (3-episode milestone): 21
 
-Total: 304 views across 14 posts (Test + Day 1–13). Followers gained: 0 (7 pre-existing). Money made: $0.
+→ Day 18 (Grok algorithm post): 16
+
+Total: 320 views across 15 posts (Test + Day 1–13 + Day 18). Followers gained: 0 (7 pre-existing). Money made: $0.
 That is the real starting point — consistency is the test, not virality.
 Week 3 (8/25 pivot): X operations is the main line — a Grok-focused content lab (testing Grok and the Grok-powered X algorithm, with real weekly numbers; see money-launch/X-内容运营手册-Grok方向-2026-08-25.md). Short-drama service line paused.
 
