@@ -447,10 +447,12 @@
     "source": "grok-bot-news-piggyback",
     "text": "Grok Bot is now bundled with more plans, official Aug 26. The pitch: give a bot a whole job. My number on a whole job: first draft cleared 8 of my 14 checks, skipped pacing and the paid-card beat. Delegation isn’t inspection. Which check do you refuse to skip? #Grok #AI",
     "published": false,
-    "needs_user_action": true,
+    "needs_user_action": false,
     "scheduled_date": "2026-08-30",
     "scheduled_time": "21:20 Beijing",
     "card": "money-launch/发布配图/2026-08-30-x-day30-v3-realasset.png",
-    "note": "Single post (thread retired per v1.14). Text = A2 (fact-checked 8/29 21:05: Grok Bot beta 8/11, bundled into more plans 8/26). v3 real-asset card. Honest framing: 8/14 from Grok drafting test 8/21. Details money-launch/X-day30-grok-bot-post.md"
+    "note": "Single post (thread retired per v1.14). Text = A2 (fact-checked 8/29 21:05: Grok Bot beta 8/11, bundled into more plans 8/26). v3 real-asset card. Honest framing: 8/14 from Grok drafting test 8/21. Details money-launch/X-day30-grok-bot-post.md",
+    "status": "skipped",
+    "pivot_note": "2026-08-31 用户确认未发;Grok Bot 8/26 进套餐新闻已过 24-48h 借势窗口(v1.20 无窗口不发慢帖),不补发;滚动对照改 2 帖制(day29↔9/1 mp4)"
   }
 ]
