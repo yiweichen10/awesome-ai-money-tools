@@ -304,19 +304,19 @@
     "day": 14,
     "slot": "morning",
     "source": "grok-video-series",
-    "text": "Making a short-drama cold open with Grok Imagine Video (the free window is live).\n\n6-second clip: a city freezing in real time - cars dead mid-road, snow swallowing the street.\n\nThis is the first shot of the doomsday sample. Actual output.\n\n#ShortDrama #AI",
+    "text": "6 seconds of a city freezing in real time — cars dead mid-road, snow swallowing the street.\n\nOne prompt in Grok Imagine Video. First shot of my doomsday short-drama sample, actual output.\n\nWhat would you check first before trusting an AI video tool with a real shot? #Grok #AI",
     "published": false,
     "needs_user_action": true,
     "prompt": "6-second shot: a frozen city at the moment the blackout hits - cars dead mid-road, traffic lights sheathed in ice, snow swallowing the street in seconds, a stray cat freezing stiff on a car roof, cold blue light, cinematic vertical short-drama opening, subtle film grain.",
-    "plan": "money-launch/grok-video-series-2026-08-24.md",
-    "scheduled_date": "2026-08-26",
-    "note": "Clip A RECEIVED 2026-08-24: E:/下载/Video/generated_video_2.mp4 (6.04s, 448x672, 24fps, 4.9MB; cold blue dark scene, matches EP1 city-freeze prompt by color analysis). Archived to 末世短剧样品/10-样片A-ep1-city-freeze-grok-2026-08-24.mp4. 256 chars, 2 tags, no links, no inducement.",
+    "plan": "money-launch/X-day32-mp4-post-2026-09-01.md",
+    "scheduled_date": "2026-09-01",
+    "note": "2026-08-31 重定稿(v1.19/v1.20):9/1 mp4 真实素材帖=3 帖滚动对照第 3 帖;去掉已过期的\"免费窗口\"表述;276 chars, 2 tags, no links. 主稿+可选插单稿B(8/30 Grok Bot×X 新闻)见 money-launch/X-day32-mp4-post-2026-09-01.md",
     "clip": "money-launch/末世短剧样品/10-样片A-ep1-city-freeze-grok-2026-08-24.mp4",
     "clip_specs": "6.04s, 448x672, 24fps, 4.9MB",
     "published_date": null,
     "reported": null,
-    "status": "paused_pivot",
-    "pivot_note": "Short-drama line paused 2026-08-25 (user pivot to X operations). Assets archived; may repurpose clip/cards later."
+    "status": "ready",
+    "pivot_note": "2026-08-31:短剧线已降为评测案例素材(v1.19),本 clip 重定位为 9/1 形式对照帖(day32),非纯短剧线内容"
   },
   {
     "day": 15,
@@ -400,7 +400,8 @@
     "published_date": "2026-08-27",
     "published_version": "v1 final (255 chars) + card",
     "card": "money-launch/发布配图/2026-08-27-x-day19-grok-text-test.png",
-    "note": "8/27 data/test post (week-1 rhythm: daily data or Grok test). Prepared 8/26. Real recorded test: Grok chat fast model -> EP3 English draft (8/8 first pass), + polish + human pass -> 14/14 (files: 双语出海/07-ep3-script-en-grok-v1.md, 09-ep3-script-en-v2.md). 255 chars, 2 tags, no links, no inducement. [8/27: published by user; 24h data due 8/28]"
+    "note": "8/27 data/test post (week-1 rhythm: daily data or Grok test). Prepared 8/26. Real recorded test: Grok chat fast model -> EP3 English draft (8/8 first pass), + polish + human pass -> 14/14 (files: 双语出海/07-ep3-script-en-grok-v1.md, 09-ep3-script-en-v2.md). 255 chars, 2 tags, no links, no inducement. [8/27: published by user; 24h data reported 8/28: 16/0/0/0]",
+    "reported": "16 views, 0 hearts, 0 replies, 0 followers gained"
   },
   {
     "day": 20,
@@ -422,5 +423,34 @@
     "card": "money-launch/发布配图/2026-08-28-x-day20-thread.png",
     "doc": "money-launch/X-day28-grok-workflow-thread.md",
     "note": "8/28 premium post 2: Grok writing workflow Thread (7 posts, each verified <=280 chars; tags only on T1/T7; no links, no inducement). Based on real 8/21 test (Grok chat fast model -> EP3 draft 8/8 -> polish + human 14/14). Card rendered 8/27 (355KB). Day 18 data post template saved at money-launch/X-day18-data-post.md."
+  },
+  {
+    "day": 29,
+    "slot": "evening",
+    "source": "two-images-real-assets",
+    "text": "Two files from one Grok week. The image took one prompt. The script took 14 checks — Grok's first draft passed 8, missed 6, all craft. One human pass made it 14/14 in under an hour. Where's your bottleneck: making it, or judging it? #Grok #AI",
+    "published": true,
+    "needs_user_action": true,
+    "scheduled_date": "2026-08-29",
+    "scheduled_time": "21:20 Beijing",
+    "images": [
+      "money-launch/发布配图/2026-08-29-x-day29-checklist-sheet.png",
+      "money-launch/发布配图/2026-08-29-x-day29-real-frame-f3.png"
+    ],
+    "note": "Format v3 post #1 (real work files + real generated frame, 2 images). 242 chars, 2 tags, no links. Source: 受众优先计划 8/29 排期; details money-launch/X-day29-two-images-post.md",
+    "published_date": "2026-08-29",
+    "data_snapshot": "8/30 白天报(约13h): 10 views / 0 hearts / 0 replies(外部) / 0 new followers; 账号粉丝 8→7(前几日掉1,日期不详); 24h 到期 8/30 21:20"
+  },
+  {
+    "day": 30,
+    "slot": "evening",
+    "source": "grok-bot-news-piggyback",
+    "text": "Grok Bot is now bundled with more plans, official Aug 26. The pitch: give a bot a whole job. My number on a whole job: first draft cleared 8 of my 14 checks, skipped pacing and the paid-card beat. Delegation isn’t inspection. Which check do you refuse to skip? #Grok #AI",
+    "published": false,
+    "needs_user_action": true,
+    "scheduled_date": "2026-08-30",
+    "scheduled_time": "21:20 Beijing",
+    "card": "money-launch/发布配图/2026-08-30-x-day30-v3-realasset.png",
+    "note": "Single post (thread retired per v1.14). Text = A2 (fact-checked 8/29 21:05: Grok Bot beta 8/11, bundled into more plans 8/26). v3 real-asset card. Honest framing: 8/14 from Grok drafting test 8/21. Details money-launch/X-day30-grok-bot-post.md"
   }
 ]

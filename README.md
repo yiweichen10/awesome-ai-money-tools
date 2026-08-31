@@ -40,10 +40,14 @@ Views per post since restarting on X:
 → Day 13 (3-episode milestone): 21
 
 → Day 18 (Grok algorithm post): 16
+→ Day 19 (Grok text test): 16
+→ Day 20 (Grok workflow thread): 14 (8.4h snapshot, 0 external replies)
+→ Day 29 (two-image real assets): 10 (≈13h snapshot)
+→ Day 30 (Grok Bot plans): pending report
 
-Total: 320 views across 15 posts (Test + Day 1–13 + Day 18). Followers gained: 0 (7 pre-existing). Money made: $0.
+Total: 360 views across 19 posts (known values; day 30 pending). Followers gained: 0 (7 pre-existing, now 7 after 1 unfollowed, date unknown). Money made: $0.
 That is the real starting point — consistency is the test, not virality.
-Week 3 (8/25 pivot): X operations is the main line — a Grok-focused content lab (testing Grok and the Grok-powered X algorithm, with real weekly numbers; see money-launch/X-内容运营手册-Grok方向-2026-08-25.md). Short-drama service line paused.
+Week 3+ (8/25 pivot): X operations is the main line — a Grok-focused content lab with real weekly numbers (see money-launch/X-周报-2026-08-31.md). Short-drama service line paused; main line is now AI tool reviews/benchmarks (AGENTS v1.19) with $10 first-income plan running (AGENTS v1.20).
 
 ---
 
