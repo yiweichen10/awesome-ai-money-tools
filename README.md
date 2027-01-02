@@ -113,6 +113,7 @@ Starting at **$49 for a one-episode pilot**. Portfolio and sample episodes are a
 | [HeyGen](https://heygen.com) | Avatar Videos | Corporate training, multilingual ads |
 | [Descript](https://descript.com) | Video Editing | High-speed podcast/YouTube editing |
 | [Runway](https://runwayml.com) | Generative Video | Cinematic stock footage, VFX services |
+| [GenPlenty](https://genplenty.com/) | Image-to-video generation | Turn a client’s existing product photos into short storefront clips |
 
 ### 💰 All-in-One Business & Automation
 | Tool | Best For | Monetization Angle |
